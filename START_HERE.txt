@@ -1,0 +1,26 @@
+VIDEO GAME SALES ANALYZER — QUICK START
+
+1. Install Python 3.10 or newer.
+2. Download the Kaggle Video Game Sales dataset:
+   https://www.kaggle.com/datasets/gregorut/videogamesales
+3. Extract vgsales.csv into the data folder.
+4. Open a terminal in this folder.
+5. (Recommended) Create and activate a virtual environment:
+   Windows PowerShell:
+       py -m venv .venv
+       .venv\Scripts\Activate.ps1
+   macOS/Linux:
+       python3 -m venv .venv
+       source .venv/bin/activate
+6. Install libraries:
+       python -m pip install -r requirements.txt
+7. Run:
+       python analyzer.py
+8. Find charts and CSV result tables in outputs/.
+
+To test before downloading Kaggle data:
+    python analyzer.py --input sample_data/vgsales_sample.csv
+
+IMPORTANT:
+The included sample is synthetic and only tests the program. Use the full Kaggle CSV for assignment findings.
+See README.md for complete instructions, methodology, troubleshooting, and submission checklist.

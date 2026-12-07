@@ -1,0 +1,9 @@
+Rank,Name,Platform,Year,Genre,Publisher,NA_Sales,EU_Sales,JP_Sales,Other_Sales,Global_Sales
+1,Sample Quest,PS2,2000,Action,Sample Studio,2.0,1.0,0.5,0.2,3.7
+2,Pixel Kart,GBA,2001,Racing,Sample Studio,1.0,0.8,0.3,0.1,2.2
+3,Monster Garden,DS,2005,Role-Playing,Example Games,0.7,0.4,1.2,0.1,2.4
+4,Space Tactics,PS3,2010,Strategy,Example Games,0.4,0.5,0.2,0.1,1.2
+5,City Builder,PC,2012,Simulation,Sample Studio,0.3,0.6,0.0,0.1,1.0
+6,Hero Adventure,X360,2015,Action,Example Games,1.5,0.9,0.1,0.2,2.7
+7,Missing Year,PSP,,Adventure,Sample Studio,0.2,0.1,0.1,0.0,0.4
+8,Indie Puzzle,PC,2015,Puzzle,Example Games,0.1,0.2,0.0,0.0,0.3
